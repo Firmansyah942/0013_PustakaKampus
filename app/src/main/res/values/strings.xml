@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PustakaKampus</string>
+    <string name="app_tagline">E-Library &amp; Sirkulasi Buku Perpustakaan Kampus</string>
+    <string name="nav_catalog">Katalog</string>
+    <string name="nav_loans">Peminjaman</string>
+    <string name="nav_admin">Admin</string>
+    <string name="nav_profile">Profil &amp; Arsip</string>
+</resources>
