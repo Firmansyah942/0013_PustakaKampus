@@ -1,0 +1,6 @@
+{
+  "name": "PustakaKampus",
+  "description": "Aplikasi E-Library & Peminjaman Buku Perpustakaan Kampus berbasis REST API dengan katalog buku, kategori rak, transaksi peminjaman/pengembalian, manajemen anggota, dan arsip dokumen PDF lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
