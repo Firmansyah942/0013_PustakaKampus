@@ -1,0 +1,1 @@
+- 2026-12-18: pastikan folder build dan room tidak ikut
