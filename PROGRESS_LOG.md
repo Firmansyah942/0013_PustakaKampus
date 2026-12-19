@@ -1,2 +1,3 @@
 - 2026-12-18: pastikan folder build dan room tidak ikut
 - 2026-12-18: update progres mingguan minggu 1-6 di readme
+- 2026-12-19: rapihin state flow dan validasi viewmodel
