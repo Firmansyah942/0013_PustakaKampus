@@ -2,3 +2,4 @@
 - 2026-12-18: update progres mingguan minggu 1-6 di readme
 - 2026-12-19: rapihin state flow dan validasi viewmodel
 - 2026-12-20: rapihin padding, scroll, sama responsif layar
+- 2026-12-21: cek ulang kontrak api sandbox dan mysql
